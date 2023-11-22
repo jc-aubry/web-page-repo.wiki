@@ -1,0 +1,1 @@
+L'entreprise a été créée en 1952
