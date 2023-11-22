@@ -1,2 +1,2 @@
-* [Home](Home)
-* [getting started](getting started)
+* [Home](https://github.com/jc-aubry/web-page-repo/wiki)
+* [getting started](https://github.com/jc-aubry/web-page-repo/wiki/getting-started)
